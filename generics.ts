@@ -21,14 +21,7 @@ console.log("Intersection Type:", emp);
 
 
 
-let someValue: unknown = "Learning TypeScript";
 
-let strLength1: number = (someValue as string).length;
-
-let strLength2: number = (<string>someValue).length;
-
-console.log("Type Assertion Length 1:", strLength1);
-console.log("Type Assertion Length 2:", strLength2);
 
 
 
@@ -49,3 +42,18 @@ function getFirstElement<T>(arr: T[]): T {
 console.log("First Number:", getFirstElement([1, 2, 3]));
 console.log("First String:", getFirstElement(["A", "B", "C"]));
 
+
+function printType<T>(value:T):T{
+    return value
+}
+
+console.log(printType<string>("Helllo"))
+printType<number>(33)
+printType<boolean>(true)
+
+
+function pair<T,U>(a:T,b:U){
+    return [a,b]
+}
+
+console.log(pair<number, string>(33,"Hello"))

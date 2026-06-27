@@ -112,3 +112,17 @@ let employeeId: ID = 101
 
 
 
+let tuple:[string, number]= ["Gautam", 23]
+
+let tuple2:[string, number, boolean?]= ["G", 22] //with optional value
+
+
+let tuple3:readonly[number, string] = [ 22, "a"]
+
+
+// tuple3.push(5)   // can not modify beacuse it is readonly
+
+console.log(tuple) 
+
+
+
